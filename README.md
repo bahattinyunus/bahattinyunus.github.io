@@ -112,3 +112,7 @@ Derlenen dosyalar otomatik olarak `dist/` dizinine çıkar ve GitHub Actions üz
 <div align="center">
   <sub>© 2026 <strong>Bahattin Yunus Çetin</strong> · Ankara, Türkiye · MIT Lisansı ile lisanslanmıştır.</sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
